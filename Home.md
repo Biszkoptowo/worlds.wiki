@@ -11,4 +11,6 @@ Następnie trzeba sklonować to repozytorium zamiast istniejącego już folderu 
 
 Po tym wszystkim powinniście mieć dostęp do repo i mieć zdolność komitowania zmian.
 
+Komitowanie zmian was tutaj ne naucze, ale zawsze mogę to wytłumaczyć jeśli ktoś ne potrafi :D
+
 **Mam tylko proźbę, żebyście nazywali komity jako data i godzina wysyłania tego komita, pozwoli to uniknąć chaosu**
