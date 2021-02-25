@@ -10,4 +10,5 @@ C:\Users\%userprofile%\AppData\LocalLow\IronGate\Valheim
 Następnie trzeba sklonować to repozytorium zamiast istniejącego już folderu 'worlds'. Jeżeli potrzebujecie zachować jakiś swój własny istniejący już świat musicie sobie go sobie gdzieś zapisać zanim sklonujecie to repo i później dodać go do folderu. Stworzyłem plik .gitignore który sprawia że inne światy niż ten nasz wspólny nie będą komitowane na Gita. Nadal możecie tworzyć inne światy i Git nie będzie na nie wpływał.
 
 Po tym wszystkim powinniście mieć dostęp do repo i mieć zdolność komitowania zmian.
+
 **Mam tylko proźbę, żebyście nazywali komity jako data i godzina wysyłania tego komita, pozwoli to uniknąć chaosu**
