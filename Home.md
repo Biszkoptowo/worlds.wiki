@@ -1,6 +1,7 @@
 Uruchomienie repozytorium jest bardzo proste. 
 
-Na początku musicie mi podać wasze emaile powiązane z kontami na GitHubie, żebym was mógł dodać jako edytorów.
+Na początku musicie mi podać wasze emaile powiązane z kontami na GitHubie, żebym was mógł dodać jako edytorów. Zaproszenie przyjdzie wam na tego maila.
+
 Po tym należy wejść na tę ścieżkę na swoim komputerze:
 
 C:\Users\%userprofile%\AppData\LocalLow\IronGate\Valheim
